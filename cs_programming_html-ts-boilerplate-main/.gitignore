@@ -1,0 +1,7 @@
+/.idea/
+/dist/
+.DS_Store
+.env
+*.iml
+/node_modules/
+package-lock.json

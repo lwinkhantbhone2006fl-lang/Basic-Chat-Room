@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="../dist/main.js" defer></script>
+    <title>Chat Room</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        fieldset{
+            background: #e6e6;
+            border-radius: 10px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            max-width: 500px;
+            margin: 0 auto 20px auto;
+        }
+        legend{
+            font-size: 18px;
+            padding: 0 10px;
+        }
+        #messages {
+            max-height: 300px;
+            overflow-y: auto;
+        }
+        #messages p {
+            background: #f4f4f4;
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin-bottom: 8px;
+            border: 1px solid #ddd;
+            font-size: 14px;
+        }
+        .input-row{
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            gap: 10px;
+        }
+        .input-row input{
+            flex: 1;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #efefef;
+        }
+        .input-row button{
+            padding: 10px 15px;
+            border: none;
+            background: #4a90e2;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .input-row button:hover{
+            background: #357ac9;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Chat Room</h1>
+
+<fieldset>
+    <legend><strong>Messages</strong></legend>
+    <div id="messages"></div>
+</fieldset>
+
+<div class="input-row">
+    <input id="nameInput" type="text" placeholder="Enter your name"/>
+    <input id="messageInput" type="text" placeholder="Enter your message"/>
+    <button id="sendButton">Send</button>
+
+
+</div>
+
+</body>
+</html>
